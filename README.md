@@ -10,5 +10,6 @@ Tile icons for the TalentZök App Launcher (Cloudflare Access). This repo is **p
 | Commission Calculator | `icons/commission-calculator.png` |
 | Candidate Submittals | `icons/candidate-submittals.png` |
 | Email Studio | `icons/email-studio.png` |
+| Contract Review | `icons/contract-review.png` |
 
 Each Access application's `logo_url` points at `https://raw.githubusercontent.com/TalentZok-Automation-Team/app-icons/main/icons/<name>.png`. Sources are in `src/` (256×256 SVG, TalentZök orange `#E87722`, white 24-unit line glyphs). To change an icon, edit its SVG, export a 256×256 PNG with the same name, and push. The tile updates on its own.
